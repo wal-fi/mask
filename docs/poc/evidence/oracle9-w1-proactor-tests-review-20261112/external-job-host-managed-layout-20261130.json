@@ -1,0 +1,36 @@
+{
+  "measured_utc": "2026-11-30T14:15:51.7981711Z",
+  "checkpoint": "c0125ef5b3803aebe5216bcc4b9c9fcc5af78731",
+  "source": "docs/poc/oracle9_w1_external_job_host.ps1",
+  "source_sha256": "b6382d4979bf399e76735a37070da33df4767e9f9c097c0b7ef218aa4faacd94",
+  "csharp_sha256": "23709a830135fe2b2927bdac63f0d010928902cb8203439b5ed4fcbb1837f65e",
+  "csharp_bytes": 13675,
+  "compiler": "Windows PowerShell Add-Type, fresh noninteractive process without profile",
+  "extraction": "SingleQuotedHereString AST value under BindNative, after one read and SHA-256 check of the complete host",
+  "compile_ms": 827,
+  "status": "PASS",
+  "exit_code": 0,
+  "pointer_bytes": 8,
+  "struct_sizes_bytes": {
+    "BasicLimit": 64,
+    "IoCounters": 48,
+    "ExtendedLimit": 144,
+    "Accounting": 48,
+    "ProcessIdList": 24
+  },
+  "field_offsets_bytes": {
+    "BasicLimit.LimitFlags": 16,
+    "BasicLimit.ActiveProcessLimit": 40,
+    "ExtendedLimit.IoInfo": 64,
+    "ExtendedLimit.ProcessMemoryLimit": 112,
+    "Accounting.TotalProcesses": 36,
+    "Accounting.ActiveProcesses": 40,
+    "ProcessIdList.ProcessId0": 8
+  },
+  "comparison": "All five structure sizes and seven offsets matched the reviewed layout",
+  "inspection": "Marshal.SizeOf(Type) and Marshal.OffsetOf(Type, string) on the compiled structure types",
+  "host_entry_evaluated": false,
+  "compiled_binding_methods_invoked": false,
+  "native_job_probe_performed": false,
+  "gateway_available": false
+}

@@ -1,8 +1,8 @@
-# Fase 9 W1 — host externo H: fonte e validação somente falsa
+# Fase 9 W1 — validação da lógica e do layout gerenciado de H
 
 ## Estado e escopo
 
-2026-11-30: implementação local de H revisada e aceita SOMENTE com portas falsas. Fonte e teste integram juntos este incremento para publicação autorizada. Nenhuma compilação C#, entrada válida, park real, DLL/job/processo S ou outro efeito nativo executado. Todos os gates físicos e de produto continuam OPEN; Gateway indisponível.
+Na primeira revisão de 2026-11-30, a lógica de H foi aceita com portas falsas. Fonte e teste foram publicados juntos em `c0125ef`. A seção final registra a medição posterior da compilação e do layout gerenciado. A aceitação de produto segue pendente e o Gateway ainda está indisponível.
 
 A consulta Microsoft foi autorizada separadamente pelo usuário e concluída antes da fonte. O pacote primário71440b67 separa fatos de API, escolhas e prova física. Aceite documental ef1d sob HD-R6 precedeu o código. As precisões SR3 da revisão do fonte resolvem abreviações de categoria/ordem/último erro sem mudar portas, contenção ou permissão nativa.
 
@@ -60,8 +60,18 @@ No diretório docs/poc/evidence/oracle9-w1-proactor-tests-review-20261112/:
 
 Raw CLI/logs/roteiros auxiliares/snapshots/pessoais permanecem LOCAIS e não entram no commit.13pins públicos antigos e prefixo D4 exatos; desenhoef1d e pacote primário71440b67 preservados. app124/state16/tentativa não foram lidos nem alterados.
 
-## Próximo gate, ainda sem execução admitida
+## Compilação e layout gerenciado — 2026-11-30
 
-Proposta limitada: compilar SOMENTE o literal C# dos MESMOS bytes revisados em um processo de desenvolvimento isolado e consultar APENAS tamanhos/offsets/layout managed,sem chamar método PInvoke,criar job,abrir/duplicar/fechar handle,iniciar S,avaliar entrada de H ou consultar ambiente/configuração. Este fechamento NÃO concede essa autoridade; a restrição HD-R6 continua válida até autorização específica. Preparar/revisar a costura exata antes da execução,sem ampliar para experimento nativo.
+O usuário autorizou o teste limitado de compilação e layout. Em uma sessão separada de Windows PowerShell, sem perfil, o teste conferiu o SHA-256 do host publicado e extraiu o literal C# de `BindNative` pela árvore sintática. O literal de 13.675 bytes compilou com `Add-Type` em 827 ms. A reflexão mediu o layout dos tipos gerenciados num processo com ponteiros de 8 bytes. O teste terminou com código 0.
 
-Mesmo esse gate parcial,quando autorizado,não provará R1–R3,Process.Handle físico,não herança,nesting/OUTER,LAST_CLOSE,EOF/preamble/Dispose,bloqueio/controle/park/silêncio reais,ambiente/kernel/S/G/N1–N16/B1/B2/D-090/TLS/ingressos ou produto. Nenhum deployment,DB,credencial,rede operacional ou Gateway disponível por esta validação.
+| Estrutura | Tamanho em bytes | Offsets em bytes |
+|---|---:|---|
+| `BasicLimit` | 64 | `LimitFlags` 16, `ActiveProcessLimit` 40 |
+| `IoCounters` | 48 | |
+| `ExtendedLimit` | 144 | `IoInfo` 64, `ProcessMemoryLimit` 112 |
+| `Accounting` | 48 | `TotalProcesses` 36, `ActiveProcesses` 40 |
+| `ProcessIdList` | 24 | `ProcessId0` 8 |
+
+Os cinco tamanhos e sete offsets coincidiram com o layout revisado. O recibo inclui os hashes e as medições. [Recibo de compilação e layout](poc/evidence/oracle9-w1-proactor-tests-review-20261112/external-job-host-managed-layout-20261130.json)
+
+A execução de H, as chamadas Win32 do vínculo, os direitos R1–R3, o transporte e a contenção reais ainda precisam de provas próprias. A próxima revisão deve delimitar o ensaio isolado de direitos e custódia sobre o vínculo existente, seguindo XJ3 e NP8. Os critérios de aceitação no Oracle Linux 9.8 continuam em aberto.

@@ -1,4 +1,24 @@
-## ATUAL — fonte H revisada só com fakes; compilação/layout real pendentes — 2026-11-30
+## ATUAL — compilação e layout gerenciado de H aprovados — 2026-11-30
+
+O usuário autorizou o teste de compilação e layout. Sobre `c0125ef`, o
+PowerShell de desenvolvimento compilou o literal C# do host publicado
+`b6382d49` em 827 ms. Ponteiros de 8 bytes, cinco tamanhos e sete offsets
+conferidos com o layout revisado. Escopo medido por reflexão sobre os tipos
+gerenciados. O teste da lógica com 256 casos permanece como medição anterior.
+
+A próxima revisão deve definir a menor prova isolada de direitos e
+custódia sobre o vínculo existente, conforme XJ3 e NP8. Os direitos
+R1–R3, o comportamento dos streams e a contenção continuam pendentes.
+O destino de aceitação segue Docker local com Oracle Linux 9.8. O ingresso
+PGWire ainda recusa consultas. Gateway indisponível.
+
+Ver `docs/PHASE-9-W1-ORACLE-EXTERNAL-JOB-HOST-VALIDATION.md` para o
+resultado e as fronteiras do teste. As chamadas Claude2 citadas abaixo
+já foram recuperadas. Conferir o Git atual e somente a sessão autorizada
+antes de retomar. Continuam aplicáveis os limites para efeitos reais e a
+divisão de papéis entre Claude2 e o revisor.
+
+## HISTÓRICO — fonte H revisada com fakes antes da compilação — 2026-11-30
 
 7516/15114/29721/27248/50812 TERMINAIS0/success/is_errorFalse,sem denials/
 stderr,recuperadas. Zero C2 da sessão autorizado confirmado após última.
