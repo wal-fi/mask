@@ -1,0 +1,22 @@
+{
+  "execution": 27248,
+  "terminal_exit": 0,
+  "service_is_error": false,
+  "denials": [],
+  "test_sha256": "cee880dae2ce4d5414681397da2bd041ec00cf30e1ea810ceac91b3818131b6e",
+  "bytes": 138197,
+  "lines": 2860,
+  "all_prior_5bde_bytes_exact": true,
+  "root_read_all_25_added_lines": true,
+  "focused_actual_new_oracles": 2,
+  "failed": 2,
+  "failures": [
+    "sanity_emit_contract_rejects_control_status_bool: ASSERT NOT_REJECTED",
+    "sanity_emit_contract_rejects_control_status_array: ASSERT NOT_REJECTED"
+  ],
+  "helper_and_fixture_capture_only": true,
+  "source_unchanged": true,
+  "source_execution": false,
+  "native_execution_or_compilation": false,
+  "next": "Only add exact string type guard for Status in Assert-Common, all other bytes readonly"
+}

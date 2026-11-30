@@ -1,5 +1,12 @@
 # W1: próximo vínculo do host H — somente reconciliação pública
 
+## NH6 — corpos revisados textualmente; prova física não admitida
+
+H b6382d49 contém os31corpos reais e C#embarcado; Root leu TODOS e conferiu assinaturas/constantes/layout contra primários71440b67/backend10c9058f.256casos da lógica privada com portas falsas passaram; isto NÃO compila/carrega nem executa esses31corpos. Precisões SR3 de categoria/ordem/último erro e histórico RED constam em HOST-VALIDATION e source-review-20261130.
+
+Fonte+teste integram juntos o incremento falso; direitos/ABI/compilação,mesmoProcess.Handle/não herança física,framing/EOF/bloqueio/controle/park/silêncio e todos os gates nativos/produto permanecem OPEN. A proposta limitada de compilação/layout managed não admite PInvoke/job/S/entrada e ainda precisa de autorização própria. Gateway indisponível.
+
+
 ## NH5 — autoridade documental concedida; contrato primário revisto sob HD-R6
 
 2026-11-30. O usuário respondeu autorizado ao pedido exclusivo de leitura de páginas oficiais Microsoft. Root consultou24fontes primárias,com URLs/fatos/limites/versionamento no pacote external-job-host-primary-docs-20261130.md,71440b67/120linhas/13.022bytes. A pendência de NH4 está resolvida SOMENTE para consulta documental. Não é autorização de inspeção de ambiente,SDK/efeito nativo,rede operacional ou produto e não será pedida novamente para esse mesmo escopo.

@@ -1,5 +1,12 @@
 # W1: revisão do contrato específico de H/N-C
 
+## HD-R7 — primeira fonte aceita somente com portas falsas
+
+Root leu TODA fonteb6382d49 de1843linhas/31corpos e todos os deltas dos reparos do harness.256/256PASS,116sanidades,325666ms,stderr0 com teste7b3be650. REDs de duas contradições DO TESTE medidos ANTES dos reparos; fonte permaneceu INALTERADA. Ver HOST-VALIDATION e SR1/HT-R8/HT-R9/SR3/SR4 no source-review-20261130. SR3 fecha explicitamente categorias/ordem/último erro de implementação sem alterar custódia,portas ou autorização nativa.
+
+Aceite de fonte+teste JUNTOS para publicação autorizada SOMENTE neste escopo falso. HD-R6 não admitia compilação/execução e esta restrição permanece: Add-Type/C#/layout físico,R1–R3,Process.Handle/não herança/streams/controle/park/silêncio reais e todos os gates de produto OPEN. Próxima proposta é só compilação/layout managed dos mesmos bytes,sem PInvoke/job/S/entrada,mas exige autorização específica; não executar por inferência. Gateway indisponível.
+
+
 ## HD-R6 — apêndice final revisto; somente escrita local de fonte e QA falsa
 
 5176 TERMINAL0/success/is_errorFalse,sem denials/stderr,recuperada. Root leu TODO retorno,TODAS267linhasdelta e TODO apêndice final. Desenhoef1d6d7100ff70430f76bf24ff685886b0445bd5d83cc9c21a3627014f04988e,575linhas/46.413bytes. O apêndice tem125linhas, não126 como contado no retorno; são contagens de bytes/linhas do Root. TODO prefixo D4e4f039b3,450linhas/34.797bytes,permanece EXATO. B1anterior87e e todos os deltas preservados locais. Teste RED241b4dd88c8 intocado; fonte H ainda AUSENTE no aceite.

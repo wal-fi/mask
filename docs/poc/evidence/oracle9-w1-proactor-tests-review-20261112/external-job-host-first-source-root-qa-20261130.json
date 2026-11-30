@@ -1,0 +1,33 @@
+{
+  "observed_utc": "2026-11-30T13:28:49.149176+00:00",
+  "session": "51ea0d85-05bb-4d24-ba9a-c9627c3f832f",
+  "execution": 7516,
+  "terminal_exit": 0,
+  "service_is_error": false,
+  "denials": [],
+  "source_sha256": "b6382d4979bf399e76735a37070da33df4767e9f9c097c0b7ef218aa4faacd94",
+  "source_bytes": 80407,
+  "source_lines": 1843,
+  "frozen_test_sha256": "b4dd88c8586efab3d6e1101b1c6fefda02e8b97ecf5d2bff686fdf582a1b06f7",
+  "root_read_all_source_lines": 1843,
+  "manual_review_ports": 31,
+  "fake_gate": {
+    "execution": 41109,
+    "exit": 1,
+    "milliseconds": 314258,
+    "total": 241,
+    "sanity_pass": 102,
+    "passed": 240,
+    "failed": 1,
+    "stderr_characters": 0,
+    "failures": [
+      "flow_control_at_EmitRecord_0: ASSERT RETAIN_WITHOUT_EMISSION"
+    ]
+  },
+  "classification": "Harness contradiction, not yet repaired. Same call must occur to receive CONTROL from EmitRecord; zero attempt assertion excludes its own control case. Source is NOT accepted/published.",
+  "native_execution": false,
+  "native_compilation": false,
+  "product_ready": false,
+  "protected_public_pins": 13,
+  "design_prefix_exact": true
+}

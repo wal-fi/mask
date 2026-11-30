@@ -1,0 +1,66 @@
+{
+  "observed_utc": "2026-11-30T13:50:49.428995+00:00",
+  "source_sha256": "b6382d4979bf399e76735a37070da33df4767e9f9c097c0b7ef218aa4faacd94",
+  "source_bytes": 80407,
+  "source_lines": 1843,
+  "test_sha256": "7b3be650d4df4d7c2c003140eb587ef75bc8fa87294f7b2a6b60ec4bd13ecfb1",
+  "test_bytes": 138240,
+  "test_lines": 2860,
+  "execution": 3954,
+  "exit": 0,
+  "total": 256,
+  "passed": 256,
+  "failed": 0,
+  "sanity_pass": 116,
+  "milliseconds": 325666,
+  "stderr_characters": 0,
+  "old_241_case_names_all_preserved_and_passing": true,
+  "new_case_names": [
+    "flow_probe_control_at_emitrecord_facts",
+    "sanity_emit_contract_accepts_retain_with_one_control_attempt",
+    "sanity_emit_contract_accepts_retain_without_attempt",
+    "sanity_emit_contract_rejects_control_but_confirmed",
+    "sanity_emit_contract_rejects_control_missing_key",
+    "sanity_emit_contract_rejects_control_null_ref",
+    "sanity_emit_contract_rejects_control_number_set",
+    "sanity_emit_contract_rejects_control_status_array",
+    "sanity_emit_contract_rejects_control_status_bool",
+    "sanity_emit_contract_rejects_control_wrong_identity",
+    "sanity_emit_contract_rejects_effect_after_control",
+    "sanity_emit_contract_rejects_fault_then_retain",
+    "sanity_emit_contract_rejects_ok_then_retain",
+    "sanity_emit_contract_rejects_raised_then_retain",
+    "sanity_emit_contract_rejects_second_attempt"
+  ],
+  "independent_type_probes_passed": 3,
+  "frozen_red_history": {
+    "source_absent": [
+      241,
+      102,
+      139
+    ],
+    "first_source": [
+      241,
+      240,
+      1
+    ],
+    "HT_R8": [
+      254,
+      252,
+      2
+    ],
+    "HT_R9_focused": [
+      2,
+      0,
+      2
+    ]
+  },
+  "source_unchanged_through_harness_repairs": true,
+  "root_read_all_source_and_31_ports": true,
+  "manual_native_signatures_layout_constants_review": true,
+  "native_compilation": false,
+  "native_execution": false,
+  "product_or_DB_frontend_package_suites_rerun": false,
+  "all_aggregate_native_and_product_gates": "OPEN",
+  "gateway_available": false
+}

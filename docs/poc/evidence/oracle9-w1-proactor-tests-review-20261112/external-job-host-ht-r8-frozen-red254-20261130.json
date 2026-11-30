@@ -1,0 +1,23 @@
+{
+  "observed_utc": "2026-11-30T13:37:55.477626+00:00",
+  "source_sha256": "b6382d4979bf399e76735a37070da33df4767e9f9c097c0b7ef218aa4faacd94",
+  "test_sha256": "abe0b67533253a7bb6e20f613dbca99a129ae0f2c28cc5012132a7be7a434e73",
+  "test_bytes": 135684,
+  "test_lines": 2816,
+  "total": 254,
+  "passed": 252,
+  "failed": 2,
+  "sanity_pass": 113,
+  "milliseconds": 333594,
+  "stderr_characters": 0,
+  "failures": [
+    "CASE flow_control_at_EmitRecord_0 FAIL ASSERT RETAIN_WITHOUT_EMISSION",
+    "CASE sanity_emit_contract_accepts_retain_with_one_control_attempt FAIL ASSERT RETAIN_CONTROL_ATTEMPT_REJECTED ASSERT RETAIN_WITHOUT_EMISSION"
+  ],
+  "all_old_test_bytes_exact_before_insertion": true,
+  "root_read_all_96_inserted_lines": true,
+  "native_effect_or_compilation": false,
+  "source_unchanged": true,
+  "new_fake_flow_probe": "PASS: RETAIN, single attempted CONTROL, identity held, no later port, no fake confirmed emission",
+  "next_authorized_lot": "Same C2: ONLY Assert-Common repair; all other test bytes and source READONLY"
+}

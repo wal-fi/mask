@@ -1,4 +1,49 @@
-## ATUAL — consulta Microsoft concluída; desenho H revisto para fonte local — 2026-11-30
+## ATUAL — fonte H revisada só com fakes; compilação/layout real pendentes — 2026-11-30
+
+7516/15114/29721/27248/50812 TERMINAIS0/success/is_errorFalse,sem denials/
+stderr,recuperadas. Zero C2 da sessão autorizado confirmado após última.
+Não reabrir chamadas finais nem refazer fonte/formatação/gates concluídos.
+Programou SÓC2 sessão51ea0d85-05bb-4d24-ba9a-c9627c3f832f,Opus5.5/medium;
+Root revisou/QA. Interativos são do usuário. Nenhuma quota/tarefa/reset
+nova por sucesso; nenhum AGY/conta/modelo ou outro escritor utilizado.
+
+Fonte b6382d4979bf399e76735a37070da33df4767e9f9c097c0b7ef218aa4faacd94,
+80407bytes/1843linhas: Root leu TODA implementação/31portas/C#/ABI textual.
+Teste 7b3be650d4df4d7c2c003140eb587ef75bc8fa87294f7b2a6b60ec4bd13ecfb1,
+138240bytes/2860linhas. Root3954:256/256PASS,116sanidades,325666ms,stderr0,
+sem skips/deseleção. TODOS241nomes antigos preservados e aprovados.
+
+Históricos preservados: RED241102/139SOURCE_ABSENT; primeira fonte240/241;
+RED254252/2falhas; RED2focado antes da guarda string. Defeitos DO HARNESS:
+assert zero tentativa contradizia CONTROL da própria EmitRecord; depois
+comparação aceitava bool/array Status por coerção. C2 acrescentou15casos;
+Root leu TODOSdeltas96/31/25/guarda única,provou TODOSbytes alheios iguais
+antes dos reparos e mediu RED antes de cada fix. Fonte INALTERADA todo lote.
+Probe independente3/3PASS após guarda. Raw/snapshots locais preservados.
+
+Ler TODA HOST-VALIDATION,HD-R7/NH6 e source-review-20261130 SR1/HT-R8/HT-R9/
+SR3/SR4. SR3 resolve explicitamente as abreviações de categoria/ordem/
+último erro,sem alterar portas,custódia ou autorização física. Fonte+teste
+integram JUNTOS o incremento revisto; nenhum RED isolado publicado.
+13pins antigos e prefixoD4 exatos; desenhoef1d/pacote71440b67 intactos.
+
+Próxima PROPOSTA limitada: compilar SOMENTE o literal C# dos mesmos bytes
+e consultar tamanhos/offsets/layout MANAGED,sem PInvoke/job/handle/S ou
+entrada/park. NÃO executar agora: HD-R6 proibia compilação e este aceite
+falso não concede autoridade nova. Requer autorização específica desse
+lote mínimo; revisar a costura antes da execução,sem receita operacional.
+
+Nenhum Add-Type/vínculo/SDK/nativo/ambiente/produto executado. RootQA só
+lógica capturada dos MESMOS bytes com portas FALSAS e probes de helpers;
+param/defaults/entrada/callfinal/C#/PInvoke/Process/park não avaliados.
+Todos antigos/pins/app124/state16/tentativa e pessoais/raw FIXOS; não ler
+estado/tentativa/runtime/config/ambiente/privado/binário/chat alheio.
+Sem DLL/job/processo S/thread/loop/guard/sinal,Docker/PG/SQL/credencial/
+rede operacional/deploy.106/2620/380PASS mainS continuam HISTÓRICOS.
+N-H/N-C/R1–R3/ABI/compilação/ambiente/kernel/S/G/N1–N16/B1/B2/D-090/TLS/
+ingressos/produto OPEN; Gateway indisponível. Histórico abaixo.
+
+## HISTÓRICO — consulta Microsoft concluída; desenho H revisto para fonte local — 2026-11-30
 
 Usuário AUTORIZOU leitura exclusiva da documentação pública Microsoft.
 Root consultou24fontes oficiais e registrou fatos/inferências/limites em

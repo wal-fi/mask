@@ -1,0 +1,27 @@
+{
+  "test_sha256": "5bde5dc04d4c36f4db08dc2a5dab5eff99aa0ac30abd8b677a75e3de4f7e287f",
+  "source_sha256": "b6382d4979bf399e76735a37070da33df4767e9f9c097c0b7ef218aa4faacd94",
+  "root_read_all_fix_diff_lines": 31,
+  "only_Assert_Common_changed": true,
+  "probe_exit": 1,
+  "probe_cases": [
+    {
+      "status": "string CONTROL",
+      "accepted": true,
+      "expected": true
+    },
+    {
+      "status": "bool true",
+      "accepted": true,
+      "expected": false
+    },
+    {
+      "status": "array CONTROL",
+      "accepted": true,
+      "expected": false
+    }
+  ],
+  "native_or_source_execution": false,
+  "scope": "Only captured reviewed harness helpers and literal EffectPorts, synthetic values",
+  "next_lot": "Append TWO red sanity cases only; no helper fix before Root measured RED"
+}
