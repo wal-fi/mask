@@ -1,8 +1,8 @@
-# Fase 9 W1 — validação da lógica e do layout gerenciado de H
+# Fase 9 W1 — validação do host H e prova do job vazio
 
 ## Estado e escopo
 
-Na primeira revisão de 2026-11-30, a lógica de H foi aceita com portas falsas. Fonte e teste foram publicados juntos em `c0125ef`. A seção final registra a medição posterior da compilação e do layout gerenciado. A aceitação de produto segue pendente e o Gateway ainda está indisponível.
+Na primeira revisão de 2026-11-30, a lógica de H foi aceita com portas falsas. Fonte e teste foram publicados juntos em `c0125ef`. Seguiram-se a compilação do C#, a conferência de layout e a prova do vínculo sobre um job vazio. A aceitação de produto segue pendente e o Gateway ainda está indisponível.
 
 A consulta Microsoft foi autorizada separadamente pelo usuário e concluída antes da fonte. O pacote primário71440b67 separa fatos de API, escolhas e prova física. Aceite documental ef1d sob HD-R6 precedeu o código. As precisões SR3 da revisão do fonte resolvem abreviações de categoria/ordem/último erro sem mudar portas, contenção ou permissão nativa.
 
@@ -74,4 +74,17 @@ O usuário autorizou o teste limitado de compilação e layout. Em uma sessão s
 
 Os cinco tamanhos e sete offsets coincidiram com o layout revisado. O recibo inclui os hashes e as medições. [Recibo de compilação e layout](poc/evidence/oracle9-w1-proactor-tests-review-20261112/external-job-host-managed-layout-20261130.json)
 
-A execução de H, as chamadas Win32 do vínculo, os direitos R1–R3, o transporte e a contenção reais ainda precisam de provas próprias. A próxima revisão deve delimitar o ensaio isolado de direitos e custódia sobre o vínculo existente, seguindo XJ3 e NP8. Os critérios de aceitação no Oracle Linux 9.8 continuam em aberto.
+A etapa seguinte aplicou o vínculo a um único job vazio, seguindo XJ3 e a autorização registrada em NP8.
+
+## Prova nativa sobre um job vazio — 2026-11-30
+
+O Claude2 escreveu a sonda. O revisor leu as 278 linhas, conferiu o SHA-256 da sonda e da fonte de H e verificou o parse antes da execução. A sonda extraiu nove corpos do mesmo host publicado. O único job foi anônimo e local à sessão de teste. O inventário vazio exigiu contagens cumulativa e ativa iguais a zero, mais lista de membros vazia. [Contrato do ensaio](poc/evidence/oracle9-w1-proactor-tests-review-20261112/external-job-host-empty-job-contract-20261130.md)
+
+| Execução | Resultado | Chamadas de porta | Saída |
+|---|---|---:|---|
+| Controle de digest | `REFUSED/DIGEST` antes da compilação | 0 | código 0, JSON ASCII de 149 bytes com LF, stderr vazio |
+| Job vazio | `PASS/DONE`, inventários vazios e ambos os fechamentos confirmados | 19 | código 0, JSON ASCII de 315 bytes com LF, stderr vazio, 2,060 s |
+
+Na execução positiva, F configurou e consultou o job. A derivação local retornou Q, que confirmou a configuração e a flag de não herança. O mesmo pedido de configuração devolveu `FAILED` por Q. Depois do fechamento positivo de F, Q ainda confirmou a configuração e o inventário vazio. O pedido de término por Q retornou, o job foi relido vazio e Q foi fechado. A recusa de configuração comprova o resultado daquela operação. A máscara completa de acesso não foi medida. [Recibo da execução](poc/evidence/oracle9-w1-proactor-tests-review-20261112/external-job-host-empty-job-20261130.json)
+
+Esta prova cobre configuração, consulta e derivação local com F, consulta e término com Q sobre o job vazio e a passagem de custódia observada. A execução completa de H, a duplicação para S com C, o término direto por F, os streams em vida e a contenção com membros ainda precisam de provas próprias. A próxima revisão trata da duplicação para outro processo e dos limites do transporte, seguindo XJ3 e NP8. B-1, B-2, D-090 e a aceitação no Oracle Linux 9.8 seguem abertos.

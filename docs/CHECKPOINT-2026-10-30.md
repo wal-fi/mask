@@ -1,4 +1,26 @@
-## ATUAL — compilação e layout gerenciado de H aprovados — 2026-11-30
+## ATUAL — job vazio validado pelo vínculo de H — 2026-11-30
+
+O Claude2 escreveu a sonda na execução 96570 e terminou sem erros ou
+negações. O revisor leu as 278 linhas e conferiu a fonte publicada.
+O controle de hash recusou com zero chamadas. A execução positiva
+passou pelas 19 chamadas previstas e fechou F e Q. Q recusou
+reconfiguração, continuou consultável após o fechamento de F e
+retornou do teste de término sobre job vazio. Ambos os inventários
+e a releitura após término permaneceram vazios.
+
+A execução aproveitou a autorização anterior de ensaios W1 isolados
+após revisão de contrato e contenção. A prova criou um job anônimo
+em um PowerShell separado. A próxima revisão trata da duplicação
+para outra instância de processo e do transporte de C. Ainda falta
+medir o direito R1 na instância real, o acesso de C e a contenção com
+membros. O Gateway permanece indisponível para o usuário.
+
+Ver `docs/PHASE-9-W1-ORACLE-EXTERNAL-JOB-HOST-VALIDATION.md`. Consultar
+Git atual e somente a sessão Claude2 autorizada antes de retomar.
+A execução 96570 está recuperada. As próximas condições de contenção
+devem ser revistas antes de chamar o host completo ou iniciar S/P.
+
+## HISTÓRICO — compilação e layout gerenciado de H aprovados — 2026-11-30
 
 O usuário autorizou o teste de compilação e layout. Sobre `c0125ef`, o
 PowerShell de desenvolvimento compilou o literal C# do host publicado

@@ -1,0 +1,83 @@
+{
+  "base_commit": "3f59c8509bd1f243c6357fda22d84970783719a5",
+  "source_sha256": "b6382d4979bf399e76735a37070da33df4767e9f9c097c0b7ef218aa4faacd94",
+  "probe": "docs/poc/evidence/oracle9-w1-proactor-tests-review-20261112/external-job-host-empty-job-probe-20261130.ps1",
+  "probe_sha256": "0b0faef02d0f1dfba6a92a6ab3f10a3b9d388fdf53df191978eebaf234e3657b",
+  "probe_bytes": 11760,
+  "probe_physical_lines": 278,
+  "author_call": {
+    "execution": 96570,
+    "exit_code": 0,
+    "service_error": false,
+    "denials": 0,
+    "session": "51ea0d85-05bb-4d24-ba9a-c9627c3f832f",
+    "model": "claude-opus-5-5",
+    "effort": "medium"
+  },
+  "digest_control": {
+    "observation": {
+      "kind": "W1H_EMPTY_JOB_PROBE_V1",
+      "mode": "DIGEST_CONTROL",
+      "status": "REFUSED",
+      "step": "DIGEST",
+      "ports": 0,
+      "facts": [
+        "SOURCE_PIN_MATCH",
+        "DIGEST_REFUSED"
+      ]
+    },
+    "exit_code": 0,
+    "stdout_bytes": 149,
+    "stderr_bytes": 0
+  },
+  "native_empty_job": {
+    "observed_utc": "2026-11-30T15:27:53.7276962Z",
+    "elapsed_ms": 2060,
+    "exit_code": 0,
+    "stdout_bytes": 315,
+    "stderr_bytes": 0,
+    "observation": {
+      "kind": "W1H_EMPTY_JOB_PROBE_V1",
+      "mode": "POSITIVE",
+      "status": "PASS",
+      "step": "DONE",
+      "ports": 19,
+      "facts": [
+        "SOURCE_PIN_MATCH",
+        "AST_OK",
+        "BIND_OK",
+        "F_CREATED",
+        "F_CONFIG_OK",
+        "F_MATCH",
+        "F_EMPTY",
+        "Q_DERIVED",
+        "Q_MATCH",
+        "Q_EMPTY",
+        "Q_CONFIG_DENIED",
+        "F_CLOSED",
+        "Q2_MATCH",
+        "Q2_EMPTY",
+        "Q_TERMINATE_RETURNED",
+        "Q3_EMPTY",
+        "Q_CLOSED"
+      ]
+    }
+  },
+  "anonymous_jobs_created_by_test": 1,
+  "test_children_created": 0,
+  "measured_scope": [
+    "F configured and queried; local derivation of Q succeeded",
+    "F and Q returned MATCH, including non-inheritance checks",
+    "ConfigureJob returned FAILED with Q",
+    "Q remained usable after positive F close",
+    "TerminateJob returned positive for the empty job; post-inventory empty; Q positively closed"
+  ],
+  "pending_scope": [
+    "R1 on the actual process instance",
+    "C transfer and use",
+    "complete access mask",
+    "F direct termination",
+    "kernel containment and descendant cleanup",
+    "gateway acceptance"
+  ]
+}
