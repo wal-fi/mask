@@ -1,0 +1,23 @@
+{
+  "kind": "MASKGW_W1_H_BINDING_APPENDIX_REVIEWED_FOR_LOCAL_SOURCE_V1",
+  "recorded_at_utc": "2026-11-30T12:55:56.597945+00:00",
+  "execution": 5176,
+  "service_is_error": false,
+  "permission_denials": [],
+  "root_read_all_delta_lines": 267,
+  "root_read_full_appendix": true,
+  "design_sha256": "ef1d6d7100ff70430f76bf24ff685886b0445bd5d83cc9c21a3627014f04988e",
+  "design_bytes": 46413,
+  "design_lines": 575,
+  "appendix_lines": 125,
+  "D4_prefix_exact_bytes_preserved": true,
+  "primary_packet_sha256": "71440b6775a794526e364d465e3c61238d4caca290e46550e4277ebc7cc77602",
+  "accepted_only_with_full_HD_R6": true,
+  "next_authorized": "Same Claude2 writes host source only, no execution; root full source/manual31body review then fake QA only",
+  "native_execution_authorized": false,
+  "native_compilation_authorized": false,
+  "host_source_absent_at_acceptance": true,
+  "frozen_test_sha256": "b4dd88c8586efab3d6e1101b1c6fefda02e8b97ecf5d2bff686fdf582a1b06f7",
+  "functional_gates_repeated": false,
+  "production_ready": false
+}

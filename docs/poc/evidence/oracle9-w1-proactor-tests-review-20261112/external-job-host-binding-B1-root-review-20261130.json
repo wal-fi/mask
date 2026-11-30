@@ -1,0 +1,28 @@
+{
+  "kind": "MASKGW_W1_H_BINDING_B1_INITIAL_ROOT_REVIEW_V1",
+  "recorded_at_utc": "2026-11-30T12:49:20.242924+00:00",
+  "execution": 66794,
+  "service_is_error": false,
+  "permission_denials": [],
+  "root_read_all_delta_lines": 172,
+  "added_lines": 166,
+  "design_sha256": "87eab82e5a47860aa9cf43cecd0d801fcd2c469bd73ebd9bfc08a2d220d6a900",
+  "design_bytes": 46141,
+  "design_lines": 616,
+  "D4_prefix_exact_bytes_preserved": true,
+  "accepted_for_source": false,
+  "findings": [
+    "auxiliary versus producing native call distinction",
+    "borrowed Process.Handle description",
+    "ordinary exception UNKNOWN and FirstFault consistency",
+    "job pointer and unsigned bit domains"
+  ],
+  "project_choices_closed": [
+    "type namespace",
+    "inheritance check within existing QueryConfig",
+    "pure precall refusal only"
+  ],
+  "frozen_test_sha256": "b4dd88c8586efab3d6e1101b1c6fefda02e8b97ecf5d2bff686fdf582a1b06f7",
+  "host_source_absent": true,
+  "native_or_product_calls": false
+}

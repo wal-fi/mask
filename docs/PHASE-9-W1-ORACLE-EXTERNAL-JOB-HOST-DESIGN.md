@@ -448,3 +448,128 @@ Nenhum sucesso de fake prova isso. Não há guardião genérico.
 - O objetivo de produção não se reduz a passar fakes.
 
 Todos os gates nativos e de produto continuam OPEN. O Gateway segue indisponível.
+
+## Apêndice B1 — vínculo nativo prospectivo (sob NH4 e o pacote primário de 2026-11-30)
+
+Somente desenho, corrigido sob HD-R5. O texto acima (D4 `e4f039b3`, 450 linhas) não muda. Este apêndice fecha escolhas para as MESMAS 31 portas e 14 funções, sem porta, observação, Owner, framework, launcher ou camada nova. O teste RED241 `b4dd88c8` continua congelado e o host continua AUSENTE. Nenhum corpo de porta é aceito por este apêndice: o root lê todo o delta antes de decidir sobre fonte.
+
+**Legenda:** **[Sxx]** = fato do pacote Microsoft `external-job-host-primary-docs-20261130.md`, citado pelo ID; **[P]** = escolha do projeto, incluindo as decisões do root em HD-R5; **[F]** = evidência física não medida. Um [Sxx] nunca vira [F] por citação.
+
+### B1.1 Vínculo e recusa antes de efeito
+
+- **[P] Interop estreita:** C# embarcado, no mesmo arquivo de H, compilado SOMENTE no corpo da porta `BindNative` [S23].
+  - Namespace `Maskgw.W1.ExternalJobHostBindingV1`, com os tipos `NativeApi` e `JobRef`. São identificadores de código, não valores operacionais.
+  - A entrada só DEFINE as portas (§1, §9.1). As 13 funções de lógica e a entrada canônica do RED241 não mudam.
+- **[P] Etapas de `BindNative`, nesta ordem:**
+  1. Recusa se o processo de H não for 64 bits.
+  2. Recusa se QUALQUER tipo próprio do namespace já existir na sessão. Nunca reutiliza um homônimo [S23].
+  3. Compila sem `PassThru`, com o resultado atribuído ou descartado.
+  4. Confere os tamanhos e offsets x64 (B1.3).
+- **[P] Resultado:** recusa nas etapas 1, 2 ou 4 → `FAILED`; exceção ordinária → `UNKNOWN` (coluna Falha da §6). Os dois levam ao ramo §7.2.
+- **[P] Ordem:** a preflight de assets (.NET de arquivo, padrão C0) vem antes, como na §7.1. Nenhuma API de job roda antes de `Bind=OK`.
+
+### B1.2 Assinaturas, marshalling e último erro
+
+- **[P] Funções com falha documentada consumível por último erro:**
+  - `CreateJobObjectW` [S06], `SetInformationJobObject` [S08], `QueryInformationJobObject` [S07], `TerminateJobObject` [S09], `CloseHandle` [S10], `DuplicateHandle` [S01] e `GetHandleInformation` [S05].
+  - São declaradas com `SetLastError=true` [S11].
+  - O erro é lido por `Marshal.GetLastWin32Error` [S12] imediatamente e SOMENTE no caminho de falha. Nunca se declara `GetLastError`.
+  - Um erro após sucesso nunca é interpretado. O valor bruto nunca sai em stdout, stderr ou no registro.
+  - O único código mapeado é o de lista maior, para `TOO_MANY` (BK:473-474).
+  - Nenhum caminho "sem efeito" se baseia em código de erro.
+- **[P] `GetCurrentProcess` [S02]:** sem argumentos, declarado SEM `SetLastError`, e nenhum erro é lido dele: não há retorno de falha documentado a consumir.
+- **[P] Larguras:** `BOOL` = inteiro de 4 bytes explícito [S13]; `DWORD`/`UINT` = inteiro sem sinal de 32 bits; `HANDLE` e ponteiros = largura nativa, com handle de saída por referência de largura nativa; comprimento escrito = `DWORD` por referência; estruturas por referência no layout de B1.3.
+- **[P] Por .NET, sem P/Invoke:** `Process.Handle` [S04], `StandardInput` [S14], `BaseStream` [S15] e `Stream.Close` [S17].
+
+### B1.3 Layouts e constantes (cópia fiel do backend pinado `10c9058f`)
+
+- **Estruturas:** `BasicLimit`, `IoCounters`, `ExtendedLimit`, `Accounting` e `ProcessIdList` (BK:141-198), coerentes com [S19]–[S22].
+- **Tamanhos e offsets:** 64/144/48/24 e offsets x64 (BK:202-227).
+- **Constantes:** `LIMIT_FLAGS` e `ACTIVE_PROCESS_LIMIT=2` (BK:24-29); classes 1/3/9 (BK:30-32); capacidade 2 e intervalo de comprimento da lista (BK:197, 476-482); código de término (BK:56).
+- **[P] Guarda:** os mesmos tamanhos e offsets são conferidos em `BindNative`; divergência → `FAILED`. A igualdade estática com o backend é item da revisão dos corpos (NH4 item 8) e não reabre o RED241.
+- **Semântica:** `ACTIVE_PROCESS` limita processos simultâneos [S20]. O limite cumulativo 2 é checado pelo accounting [S22]. Contagem e lista são duas leituras não atômicas (EJ4).
+
+### B1.4 Aquisição, posse e empréstimo
+
+- **[P] Uma chamada PRODUTORA de recurso por aquisição:** `CreateJobObjectW` em `CreateJob`; `DuplicateHandle` em `DeriveQ` e `DeriveC`.
+  - Auxiliares que não adquirem nada (`GetCurrentProcess`, leitura de `Process.Handle`, validação pura de argumentos) vêm ANTES dela.
+  - Depois de um retorno positivo, NENHUMA chamada nativa ou SDK ocorre antes de embrulhar a saída e retornar o carrier. A lógica grava a Ref em `$C` (§6).
+  - Nenhuma verificação roda sobre uma aquisição positiva ainda só local. Estados e resíduos incertos seguem D4 §7 e XJ3 §4, sem holder, ledger ou Owner paralelo.
+- **[P] `JobRef`:** classe selada que só guarda o valor nativo de F ou Q.
+  - Sem finalizador, sem `SafeHandle`, sem `IDisposable`; nunca fecha por coleta.
+  - A lógica não a sonda (§8.5). O único fechamento é `CloseRef` [S10].
+- **Posses diretas de H:** F e Q, fechadas só por `CloseRef`.
+- **Emprestados ou não possuídos, nunca passados a `CloseHandle`:**
+  - `Process.Handle` é emprestado da MESMA instância Process PS [S04]. Essa instância é controlada só pela porta `DisposeS`, conforme a D4. Não se promete que `DisposeS` deixe de fechar o handle interno do Process.
+  - O pseudo-handle de `GetCurrentProcess` não é posse adquirida [S02].
+  - C é um valor na tabela de handles de S [S01]; H nunca o fecha.
+- `PS`, `In`, `Out` e `Err` continuam objetos .NET da MESMA instância (padrão C0).
+
+### B1.5 Validade, bits, direitos e não herança
+
+- **[P] Saída válida de F/Q:** valor nativo diferente de nulo e diferente do padrão de todos os bits ligados, comparado como inteiro sem sinal de largura nativa. É o mesmo critério de `_handle` (BK:22, 308-309).
+  - Essa guarda vale só para saídas de job. Ela nunca invalida o pseudo-handle obtido pela API [S02] usado como processo de origem ou destino.
+- **[P] Saída de C:** reinterpretação sem sinal, preservando todos os bits da largura nativa, sem conversão com sinal. Domínio aceito: `[UInt64]` em 1..2^64−2, incluindo o domínio alto já congelado (§8.1, RED241).
+- **[S03] Direitos documentados:** QUERY=0x0004, TERMINATE=0x0008, ASSIGN_PROCESS=0x0001; `CreateJobObjectW` devolve ALL_ACCESS [S06].
+- **[P] Derivação:**
+  - Q = QUERY|TERMINATE e C = ASSIGN_PROCESS|QUERY, ambos derivados de F por `DuplicateHandle` com herança falsa e opções 0, sem `SAME_ACCESS` nem `CLOSE_SOURCE` [S01].
+  - Processo de origem: o pseudo-handle obtido pela API, nunca a constante.
+  - Destino de Q: o mesmo pseudo-handle. Destino de C: `Process.Handle` da MESMA instância PS já associada.
+  - Nunca `OpenProcess`, PID ou reabertura.
+- **[P] Não herança:**
+  - F por segurança nula [S06]; Q e C por herança falsa [S01].
+  - Além disso, a porta EXISTENTE `QueryConfig(ref)`, quando chamada sobre F ou Q conhecidos, lê as flags [S05]:
+    - INHERIT → `MISMATCH`;
+    - falha → `FAILED`, nunca flags 0.
+  - O domínio `MATCH`/`MISMATCH`/`FAILED` da §6 não muda.
+  - Não há observação ou chamada nova de `QueryConfig` na lógica.
+- **[F] Abertos:** R1 (direito de duplicação do `Process.Handle` real), R2, R3, a atenuação efetiva, a não herança física e o aninhamento J/OUTER [S18].
+
+### B1.6 Classificação das portas com efeito nativo
+
+As exceções ordinárias NÃO são capturadas no corpo. Elas propagam para `Invoke-W1XPort`, que preserva `FirstFault` e aplica a coluna Falha da §6.
+
+| Porta | Positivo | Falha definida | Incerto (inclui exceção ordinária propagada) |
+|---|---|---|---|
+| `CreateJob` | saída válida (B1.5) → `OK`(Ref) | nulo → `FAILED` [S06] | saída inválida não nula, exceção → `UNKNOWN` |
+| `ConfigureJob(F)` | ≠0 → `OK` | 0 → `FAILED` [S08] | exceção → `UNKNOWN` |
+| `QueryConfig/Counts/Members(ref)` | comprimento, domínio e flags exatos (BK:429-486, B1.5) → `MATCH`/`OK` | ≠ → `MISMATCH`; 0 ou comprimento/domínio inválidos → `FAILED` | exceção → `UNKNOWN` |
+| `DeriveQ(F)` | ≠0 e saída válida → `OK`(Ref) | só recusa PURA de domínio de entrada antes de qualquer SDK → `REFUSED` | 0, saída inválida, exceção → `UNKNOWN` |
+| `DeriveC(F,PS)` | ≠0 e saída em 1..2^64−2 → `OK`(Number) | só recusa PURA de domínio de entrada antes de qualquer SDK → `REFUSED` | 0, saída fora do domínio, exceção (inclusive ao ler `Process.Handle` [S04]) → `UNKNOWN` |
+| `TerminateJob(Q)` | ≠0 → `RETURNED` (não é sucesso [S09]) | — | 0 ou exceção → `RAISED` |
+| `CloseRef(ref)` | ≠0 → `CLOSED` | — | 0 ou exceção → `RAISED`, sem retry [S10] |
+
+- **[P] REFUSED:** nenhuma exceção ordinária é engolida para produzir `REFUSED`. Em chamadas correntes válidas, `DeriveQ` e `DeriveC` produzem só `OK`/`UNKNOWN`.
+- **[P] Duplicação 0:** retorno 0 de `DuplicateHandle` nunca é tratado como sem efeito [S01]. Não há retry, segunda cópia, fechamento remoto de C nem fechamento da origem.
+- **[P] Números:** `QueryCounts`/`QueryMembers` devolvem sempre `[int]`.
+
+### B1.7 Process e streams
+
+- **[P] Padrão C0 da MESMA instância:**
+  - `NewProcess` (C0:170);
+  - `ConfigureProcess` (C0:153-169), com os três streams redirecionados; `RedirectStandardInput` [S14] é NOVO em relação a C0:168;
+  - `StartS` (C0:178), `Associated` (C0:179), `WaitExit` (C0:189-190), `ExitCode` (C0:193), `KillS` (C0:203), `DisposeS` (C0:253).
+  - Nunca reabertura por PID.
+- **[P] Streams:**
+  - `CaptureIn` retém `StandardInput.BaseStream` [S14][S15]; `CaptureOut` e `CaptureErr` retêm os `BaseStream` de saída (C0:233, 247).
+  - `WriteIn`, `FlushIn`, `CloseIn`, `ReadOut` e `ReadErr` operam SOMENTE em bytes sobre o `BaseStream` retido. Nunca escrita, flush ou close do writer textual [S16]. `Stream.Close` libera via `Dispose` [S17].
+- **[P] Limites:** frame 23; ack 24 com sentinela 25; sondas de 1; registro ≤511 sem LF (≤512 com o LF). `EmitRecord` é o único escritor de stdout (C0:280-282). `Sleep` só bloqueia a fatia (precedente C0:219).
+- **[F] Abertos:** preâmbulo ou bytes extras, EOF observado por S, efeito de `DisposeS` sobre streams já fechados, bloqueio sem teto (XJ3 §5).
+
+### B1.8 Controle, falha e silêncio
+
+- **[P] Controle:** no corpo da porta, só `PipelineStoppedException` [S24] vira o carrier `CONTROL`, com o objeto da exceção como Ref.
+  - Nenhuma `RuntimeException` genérica é controle.
+  - O RED241 testa só o consumo dessa classificação.
+- **[F] Abertos:** que uma parada real chegue ao corpo, que `catch`, retorno ou retenção executem, e que a custódia sobreviva (§9).
+- **[P] Silêncio dos 31 corpos, com revisão manual obrigatória (o checker AST não os cobre):** um único `return` do carrier de quatro chaves; todo resultado .NET ou nativo atribuído ou descartado; sem `Write-*`/host; nenhum valor de SDK fora do carrier.
+- **[F] Aberto:** a ausência de avisos ou erros de `Add-Type` e do interpretador em stdout ou stderr [S23].
+
+### B1.9 Decisões fechadas e evidência futura
+
+- **U1 (fechada):** namespace e tipos de B1.1, com recusa de colisão antes de compilar ou reutilizar.
+- **U2 (fechada):** checagem de herança na porta existente `QueryConfig(ref)` (B1.5).
+- **U3 (fechada):** `REFUSED` de `DeriveQ`/`DeriveC` só por recusa pura de domínio de entrada antes de qualquer SDK (B1.6).
+- **U4:** medir os itens [F] de B1.5, B1.7 e B1.8 é evidência futura, num lote nativo próprio e com autorização específica. Não é receita deste desenho.
+
+Nada aqui autoriza fonte, vínculo, SDK ou efeito. Todos os gates nativos/produto continuam OPEN; Gateway indisponível.

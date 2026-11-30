@@ -1,5 +1,15 @@
 # W1: próximo vínculo do host H — somente reconciliação pública
 
+## NH5 — autoridade documental concedida; contrato primário revisto sob HD-R6
+
+2026-11-30. O usuário respondeu autorizado ao pedido exclusivo de leitura de páginas oficiais Microsoft. Root consultou24fontes primárias,com URLs/fatos/limites/versionamento no pacote external-job-host-primary-docs-20261130.md,71440b67/120linhas/13.022bytes. A pendência de NH4 está resolvida SOMENTE para consulta documental. Não é autorização de inspeção de ambiente,SDK/efeito nativo,rede operacional ou produto e não será pedida novamente para esse mesmo escopo.
+
+66794/5176 terminais0/success/is_errorFalse,sem denials/stderr,recuperadas. Root leu TODOS retornos e TODOSdeltas172/267linhas e TODO apêndice finalef1d6d71/575linhas/46.413bytes. HD-R6 aceita o fechamento documental,com suas precisões normativas sobre aquisição de J/efeitos internos do SDK/domínio por porta. D4e4f original preservada como prefixo EXATO; teste RED241b4dd intocado; nenhum funcional repetido. Não se transforma documentação em prova física.
+
+Os direitos reduzidos/origem e marshalling agora se apoiam nas fontes oficiais; escolhas do projeto permanecem explicitamente distintas. Duplicação nativa falha/saída inválida não prova ausência de efeito. Process.Handle é emprestado do MESMO Process,sem reabertura por PID; derivações usam F e pseudo-handle obtido por API. R1–R3 reais permanecem OPEN. Falso CONTROL não prova sobrevivência do catch/park; contrato de bytes não prova EOF real.
+
+Próximo único lote é a escrita LOCAL do fonte específico H sob TODO HD-R6,sem executar entrada/SDK/compilador/binding/native. Root lerá TODA implementação/31corpos antes de QA somente com portas falsas. Isso permite avançar o mesmo código de produção sem criar outro framework ou simulador substituto; fonte+teste só serão publicados juntos após os gates proporcionais revisados. Provas físicas posteriores continuam exigindo seu próprio lote de admissão. Sem perfil/argv/comando operacional/raiz/nonce/estado16/tentativa. Todos os gates nativos/produto OPEN; Gateway indisponível.
+
 ## NH4 — RED241 revisto; vínculo nativo ainda não autorizado
 
 2026-11-22.75286/8574/12276/82966/21158 TERMINAIS0/success/is_errorFalse,sem denials/stderr,recuperadas. Root leu TODOS os deltas A2/B2/B3 (42/117/127linhas),TODO relatório Read139linhas e TODO suplemento83linhas,com END_H_BINDING_RO/END_H_BINDING_SUPPLEMENT. Excesso de tamanho não suprimiu conteúdo; não é permissão adicional. As duas chamadas finais foram SOMENTE Read. A primeira declarou que não releu XJ3/parte da EJ; o suplemento depois confirmou leitura integral de XJ3/EJ/adaptador e substitui essa lacuna,sem declarar efeito nativo.

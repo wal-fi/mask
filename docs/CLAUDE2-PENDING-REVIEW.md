@@ -1,4 +1,53 @@
-## ATUAL — RED241 H congelado; revisão do binding e consulta primária pendentes — 2026-11-22
+## ATUAL — consulta Microsoft concluída; desenho H revisto para fonte local — 2026-11-30
+
+Usuário AUTORIZOU leitura exclusiva da documentação pública Microsoft.
+Root consultou24fontes oficiais e registrou fatos/inferências/limites em
+external-job-host-primary-docs-20261130.md,71440b67/120linhas/13.022bytes.
+A pendência de autorização documental anterior está RESOLVIDA,sem nova
+permissão nativa/ambiente/produto e sem consulta operacional de rede.
+
+66794/5176 TERMINAIS0/success/is_errorFalse,sem denials/stderr,recuperadas.
+Root leu TODOS retornos e TODOSdeltas172/267linhas,mais TODO apêndice final.
+Desenhoef1d6d7100ff70430f76bf24ff685886b0445bd5d83cc9c21a3627014f04988e,
+575linhas/46.413bytes; apêndice125linhas. TODO prefixo D4e4f039b3 de450
+linhas/34.797bytes EXATO. B1original87e/snapshots/raw preservados locais.
+Ler TODA HOST-DESIGN-REVIEW HD-R6/HD-R5/HD-R4 e HOST-BINDING NH5/NH4.
+HD-R6 prevalece nas precisões de aquisição de J/SDK e domínio por porta.
+
+Teste LOCALb4dd88c8586efab3d6e1101b1c6fefda02e8b97ecf5d2bff686fdf582a1b06f7,
+129.783bytes/2.720linhas,CONGELADO. RED241:102sanidadesPASS/139FAIL TODOS
+EXATAMENTE SOURCE_ABSENT,13.840ms,stderr0 é medição HISTÓRICA de22/11,
+não repetida neste lote documental. Fonte H ainda AUSENTE no aceite.
+
+Próximo ÚNICO lote: mesmaC2/sessão51ea0d85-05bb-4d24-ba9a-c9627c3f832f,
+claude-opus-5-5/medium escreve SOMENTE docs/poc/oracle9_w1_external_job_host.ps1.
+Read/Edit/Write só fonte; SEM comandos/execução. Implementar13funções de
+lógica+entrada canônica e31portas REAIS completas/C#noBindNative,sem stub,
+Owner/framework/launcher/camada nova. RED241/desenho/primários/antigos
+READONLY. Root lê TODA fonte/31corpos e confere ABI/constantes ANTES da QA.
+QA só extração privada da MESMA lógica com SDK FALSO; nunca avaliar
+entrada/param/defaults,Add-Type/PInvoke/Process ou park reais. Fonte+teste
+só integram JUNTOS depois de revisão/gates falsos; não publicar RED isolado.
+
+Nenhum efeito nativo/compilação do vínculo está admitido pelo desenho ou
+pela consulta. R1–R3,Process.Handle físico,direitos/EOF/controle/silêncio/
+ABI real e todos os gates de produto continuam OPEN. Refs de job sem
+finalizador,mesmoPS,sem PIDreopen/close emprestado,pseudo por API,UInt64
+bits preservados,UNKNOWN em duplicação incerta/FirstFault retido.
+
+Conferir GitREAL e recuperar terminais antes de chamar; validar SÓC2.
+Ativa só MONITORAR,nunca duplicar; interativos são do usuário. Não reabrir
+chamadas finais nem refazer gates/format/mainS concluídos. Nenhuma tarefa
+nova por sucesso; disponibilidade só das chamadas medidas,não reset geral.
+Preservar antigos/fontes/testes/pins/app124/state16/tentativa e pessoais/
+raw/snapshots;não ler estado/tentativa/runtime/config/ambiente/privado/
+binário/chat alheio. Sem main válido/park real/DLL/job/processo/thread/
+loop/guard/sinal,Docker/PG/SQL/credenciais/rede operacional/deploy.
+106/2.620/380PASS mainS continuam HISTÓRICOS. N-H/N-C/direitos/ambiente/
+kernel/S/G/N1–N16/B1/B2/D-090/TLS/ingressos/produto OPEN; Gateway
+indisponível. Histórico abaixo.
+
+## HISTÓRICO — RED241 H congelado; revisão do binding e consulta primária pendentes — 2026-11-22
 
 75286/8574/12276/82966/21158 TERMINAIS0/success/is_errorFalse,sem denials/
 stderr,recuperadas. Root leu TODOSdeltas42/117/127linhas dos lotesA2/B2/B3,

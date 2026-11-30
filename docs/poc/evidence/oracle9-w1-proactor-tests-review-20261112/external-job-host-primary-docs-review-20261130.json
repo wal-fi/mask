@@ -1,0 +1,137 @@
+{
+  "kind": "MASKGW_W1_H_MICROSOFT_PRIMARY_DOCS_REVIEW_V1",
+  "recorded_at_utc": "2026-11-30T12:43:38.189592+00:00",
+  "authorization": "User explicit autorizado for official Microsoft documentation only",
+  "sources": [
+    {
+      "id": "S01",
+      "title": "DuplicateHandle",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/api/handleapi/nf-handleapi-duplicatehandle"
+    },
+    {
+      "id": "S02",
+      "title": "GetCurrentProcess",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-getcurrentprocess"
+    },
+    {
+      "id": "S03",
+      "title": "Job Object Security and Access Rights",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/procthread/job-object-security-and-access-rights"
+    },
+    {
+      "id": "S04",
+      "title": "Process.Handle",
+      "url": "https://learn.microsoft.com/en-us/dotnet/api/system.diagnostics.process.handle?view=netframework-4.7.2"
+    },
+    {
+      "id": "S05",
+      "title": "GetHandleInformation",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/api/handleapi/nf-handleapi-gethandleinformation"
+    },
+    {
+      "id": "S06",
+      "title": "CreateJobObjectW",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/api/jobapi2/nf-jobapi2-createjobobjectw"
+    },
+    {
+      "id": "S07",
+      "title": "QueryInformationJobObject",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/api/jobapi2/nf-jobapi2-queryinformationjobobject"
+    },
+    {
+      "id": "S08",
+      "title": "SetInformationJobObject",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/api/jobapi2/nf-jobapi2-setinformationjobobject"
+    },
+    {
+      "id": "S09",
+      "title": "TerminateJobObject",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/api/jobapi2/nf-jobapi2-terminatejobobject"
+    },
+    {
+      "id": "S10",
+      "title": "CloseHandle",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/api/handleapi/nf-handleapi-closehandle"
+    },
+    {
+      "id": "S11",
+      "title": "DllImportAttribute.SetLastError",
+      "url": "https://learn.microsoft.com/en-us/dotnet/api/system.runtime.interopservices.dllimportattribute.setlasterror?view=netframework-4.8.1"
+    },
+    {
+      "id": "S12",
+      "title": "Marshal.GetLastWin32Error",
+      "url": "https://learn.microsoft.com/en-us/dotnet/api/system.runtime.interopservices.marshal.getlastwin32error?view=netframework-4.8.1"
+    },
+    {
+      "id": "S13",
+      "title": "Customizing structure marshalling",
+      "url": "https://learn.microsoft.com/en-us/dotnet/standard/native-interop/customize-struct-marshalling"
+    },
+    {
+      "id": "S14",
+      "title": "Process.StandardInput",
+      "url": "https://learn.microsoft.com/en-us/dotnet/api/system.diagnostics.process.standardinput?view=netframework-4.8"
+    },
+    {
+      "id": "S15",
+      "title": "StreamWriter.BaseStream",
+      "url": "https://learn.microsoft.com/en-us/dotnet/api/system.io.streamwriter.basestream?view=netframework-4.8"
+    },
+    {
+      "id": "S16",
+      "title": "StreamWriter.Close",
+      "url": "https://learn.microsoft.com/en-us/dotnet/api/system.io.streamwriter.close?view=net-10.0"
+    },
+    {
+      "id": "S17",
+      "title": "Stream.Close",
+      "url": "https://learn.microsoft.com/en-us/dotnet/api/system.io.stream.close?view=netframework-4.8"
+    },
+    {
+      "id": "S18",
+      "title": "UpdateProcThreadAttribute",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-updateprocthreadattribute"
+    },
+    {
+      "id": "S19",
+      "title": "JOBOBJECT_BASIC_PROCESS_ID_LIST",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/api/winnt/ns-winnt-jobobject_basic_process_id_list"
+    },
+    {
+      "id": "S20",
+      "title": "JOBOBJECT_BASIC_LIMIT_INFORMATION",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/api/winnt/ns-winnt-jobobject_basic_limit_information"
+    },
+    {
+      "id": "S21",
+      "title": "JOBOBJECT_EXTENDED_LIMIT_INFORMATION",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/api/winnt/ns-winnt-jobobject_extended_limit_information"
+    },
+    {
+      "id": "S22",
+      "title": "JOBOBJECT_BASIC_ACCOUNTING_INFORMATION",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/api/winnt/ns-winnt-jobobject_basic_accounting_information"
+    },
+    {
+      "id": "S23",
+      "title": "Add-Type Windows PowerShell5.1",
+      "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/add-type?view=powershell-5.1"
+    },
+    {
+      "id": "S24",
+      "title": "PipelineStoppedException",
+      "url": "https://learn.microsoft.com/en-us/dotnet/api/system.management.automation.pipelinestoppedexception?view=powershellsdk-7.6.0"
+    }
+  ],
+  "source_count": 24,
+  "packet_sha256": "71440b6775a794526e364d465e3c61238d4caca290e46550e4277ebc7cc77602",
+  "packet_lines": 120,
+  "native_or_product_calls": false,
+  "runtime_environment_config_binary_reads": false,
+  "host_source_absent": true,
+  "frozen_test_sha256": "b4dd88c8586efab3d6e1101b1c6fefda02e8b97ecf5d2bff686fdf582a1b06f7",
+  "source_authorized_by_this_consultation": false,
+  "first_goal_blocker_documentation_network_authority_resolved": true,
+  "remaining": "Close minimal documentary binding appendix and root review before source."
+}
